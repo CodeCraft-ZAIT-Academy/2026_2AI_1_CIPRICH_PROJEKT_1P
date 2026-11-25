@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="sk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEONPUMP - Domov</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #0b0f2b;
+            color: #ffffff;
+        }
+
+        header {
+            background-color: #12183b;
+            padding: 20px;
+            border: 2px solid #ff5ca8;
+            box-shadow: 0 0 15px #ff5ca8;
+            text-align: center;
+            margin-bottom: 20px;
+            border-radius: 5px;
+        }
+
+        header h1 {
+            margin: 0 0 10px 0;
+            color: #ffffff;
+            font-size: 36px;
+            text-shadow: 0 0 10px #ff5ca8, 0 0 20px #ff5ca8;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #00f0ff;
+            font-weight: bold;
+            margin: 0 10px;
+            text-shadow: 0 0 5px #00f0ff;
+        }
+
+        nav a:hover {
+            color: #ffb86b;
+            text-shadow: 0 0 5px #ffb86b;
+        }
+
+        .container {
+            display: flex;
+            gap: 20px;
+        }
+
+        aside {
+            width: 220px;
+            background-color: #12183b;
+            padding: 15px;
+            border: 1px solid #bc6cff;
+            box-shadow: 0 0 10px #bc6cff;
+            border-radius: 8px;
+            flex-shrink: 0;
+        }
+
+        aside h3 {
+            margin-top: 0;
+            color: #bc6cff;
+            text-shadow: 0 0 5px #bc6cff;
+        }
+
+        aside ul {
+            list-style-type: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        aside li {
+            margin-bottom: 10px;
+        }
+
+        aside a {
+            text-decoration: none;
+            color: #ffffff;
+            display: block;
+            padding: 8px;
+            background-color: #192052;
+            border-radius: 4px;
+            border: 1px solid #bc6cff;
+            transition: 0.2s;
+        }
+
+        aside a:hover {
+            background-color: #ffb86b;
+            color: #0b0f2b;
+            box-shadow: 0 0 10px #ffb86b;
+        }
+
+        main {
+            flex: 1;
+            background-color: #12183b;
+            padding: 20px;
+            border: 2px solid #00f0ff;
+            box-shadow: 0 0 15px #00f0ff;
+            border-radius: 8px;
+        }
+
+        main h2 {
+            color: #00f0ff;
+            text-shadow: 0 0 8px #00f0ff;
+            margin-top: 0;
+        }
+
+        .grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-top: 15px;
+        }
+
+        .card {
+            background-color: #192052;
+            padding: 15px;
+            border: 2px solid #00f0ff;
+            border-radius: 8px;
+            width: calc(50% - 8px);
+            box-sizing: border-box;
+            text-decoration: none;
+            display: block;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            border-color: #ff5ca8;
+            box-shadow: 0 0 15px #ff5ca8;
+            transform: translateY(-2px);
+        }
+
+        .card h4 {
+            margin-top: 0;
+            color: #ff5ca8;
+            text-shadow: 0 0 5px #ff5ca8;
+            font-size: 18px;
+        }
+
+        .card p {
+            color: #cccccc;
+            font-size: 14px;
+            margin-bottom: 0;
+        }
+
+        .info-full {
+            background-color: #192052;
+            padding: 15px;
+            border: 2px solid #00f0ff;
+            border-radius: 8px;
+            margin-top: 15px;
+            box-sizing: border-box;
+        }
+
+        .info-full h4 {
+            margin-top: 0;
+            color: #ff5ca8;
+            font-size: 18px;
+        }
+
+        .info-full p {
+            color: #cccccc;
+            font-size: 14px;
+            margin-bottom: 0;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 20px;
+            color: #bc6cff;
+            font-size: 12px;
+            text-shadow: 0 0 3px #00f0ff;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>NEONPUMP</h1>
+        <nav>
+            <a href="index.html">Domov</a>
+            <a href="zoznam-cvikov.html">Zoznam cvikov</a>
+            <a href="o-nas.html">O nás</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <aside>
+            <h3>Kategórie</h3>
+            <ul>
+                <li><a href="zoznam-cvikov.html">Všetky</a></li>
+                <li><a href="komplexne-cviky.html">Komplexné cviky</a></li>
+                <li><a href="izolacne-cviky.html">Izolacne cviky</a></li>
+                <li><a href="chrbat.html">Chrbát</a></li>
+                <li><a href="nohy.html">Nohy</a></li>
+                <li><a href="ramena.html">Ramená</a></li>
+                <li><a href="biceps.html">Biceps</a></li>
+                <li><a href="triceps.html">Triceps</a></li>
+                <li><a href="brucho.html">Brucho</a></li>
+                <li><a href="hrudnik.html">Hrudnik</a></li>
+            </ul>
+        </aside>
+
+        <main>
+            <h2>Vitajte v NEONPUMP</h2>
+            <p>Tento portál slúži ako jednoduchý sprievodca správnou technikou cvičenia pre začiatočníkov aj
+                pokročilých. Vyber si cvik z ponuky a zistite, ktoré svalové partie zapájate.</p>
+
+            <h3 style="color: #ffb86b; text-shadow: 0 0 5px #ffb86b; margin-top: 25px;">Obľúbené cviky</h3>
+
+            <div class="grid">
+                <a href="lat-pulldown.html" class="card">
+                    <h4>Lat Pulldown</h4>
+                    <p>Základný cvik zameraný na posilnenie svalov chrbta a zväčšenie jeho šírky.</p>
+                </a>
+
+                <a href="bench-press.html" class="card">
+                    <h4>Bench Press</h4>
+                    <p>Kráľovský tlakový cvik zameraný na budovanie objemu a sily hrudníka.</p>
+                </a>
+
+                <a href="squats.html" class="card">
+                    <h4>Drepy (Squats)</h4>
+                    <p>Komplexný cvik na budovanie silných nôh, stehien a celkovej stability.</p>
+                </a>
+
+                <a href="deadlift.html" class="card">
+                    <h4>Mŕtvy ťah (Deadlift)</h4>
+                    <p>Buduje silu celého tela so zameraním na chrbtové svalstvo a zadný reťazec.</p>
+                </a>
+            </div>
+
+            <div class="info-full">
+                <h4>O projekte NEONPUMP</h4>
+                <p>Tento portál je vytvorený ako prehľadný sprievodca pre každého, kto chce cvičiť správne a bezpečne.
+                    Všetky cviky obsahujú základné technické body pre efektívny tréning.</p>
+            </div>
+        </main>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 NEONPUMP – Všetky práva vyhradené.</p>
+    </footer>
+
+</body>
+
+</html>

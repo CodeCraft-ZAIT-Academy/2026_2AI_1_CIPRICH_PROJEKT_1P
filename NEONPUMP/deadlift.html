@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEONPUMP - Mŕtvy ťah (Deadlift)</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #0b0f2b;
+            color: #ffffff;
+        }
+
+        header {
+            background-color: #12183b;
+            padding: 20px;
+            border: 2px solid #ff5ca8;
+            box-shadow: 0 0 15px #ff5ca8;
+            text-align: center;
+            margin-bottom: 20px;
+            border-radius: 5px;
+        }
+
+        header h1 {
+            margin: 0 0 10px 0;
+            color: #ffffff;
+            font-size: 36px;
+            text-shadow: 0 0 10px #ff5ca8, 0 0 20px #ff5ca8;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #00f0ff;
+            font-weight: bold;
+            margin: 0 10px;
+            text-shadow: 0 0 5px #00f0ff;
+        }
+
+        nav a:hover {
+            color: #ffb86b;
+            text-shadow: 0 0 5px #ffb86b;
+        }
+
+        .container {
+            display: flex;
+            gap: 20px;
+        }
+
+        aside {
+            width: 220px;
+            background-color: #12183b;
+            padding: 15px;
+            border: 1px solid #bc6cff;
+            box-shadow: 0 0 10px #bc6cff;
+            border-radius: 8px;
+            flex-shrink: 0;
+        }
+
+        aside h3 {
+            margin-top: 0;
+            color: #bc6cff;
+            text-shadow: 0 0 5px #bc6cff;
+        }
+
+        aside ul {
+            list-style-type: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        aside li {
+            margin-bottom: 10px;
+        }
+
+        aside a {
+            text-decoration: none;
+            color: #ffffff;
+            display: block;
+            padding: 8px;
+            background-color: #192052;
+            border-radius: 4px;
+            border: 1px solid #bc6cff;
+            transition: 0.2s;
+        }
+
+        aside a:hover {
+            background-color: #ffb86b;
+            color: #0b0f2b;
+            box-shadow: 0 0 10px #ffb86b;
+        }
+
+        main {
+            flex: 1;
+            background-color: #12183b;
+            padding: 25px;
+            border: 2px solid #00f0ff;
+            box-shadow: 0 0 15px #00f0ff;
+            border-radius: 8px;
+        }
+
+        main h2 {
+            color: #00f0ff;
+            text-shadow: 0 0 8px #00f0ff;
+            margin-top: 0;
+            font-size: 28px;
+        }
+
+        .info-box {
+            background-color: #192052;
+            border: 1px solid #00f0ff;
+            padding: 15px;
+            border-radius: 6px;
+            margin-bottom: 20px;
+        }
+
+        .info-box h4 {
+            color: #ff5ca8;
+            margin-top: 0;
+            text-shadow: 0 0 5px #ff5ca8;
+        }
+
+        ol {
+            color: #cccccc;
+            line-height: 1.6;
+        }
+
+        ol li {
+            margin-bottom: 8px;
+        }
+
+        .back-btn {
+            display: inline-block;
+            margin-top: 20px;
+            text-decoration: none;
+            background-color: #192052;
+            color: #00f0ff;
+            border: 1px solid #00f0ff;
+            padding: 10px 15px;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: 0.2s;
+        }
+
+        .back-btn:hover {
+            background-color: #00f0ff;
+            color: #0b0f2b;
+            box-shadow: 0 0 10px #00f0ff;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 20px;
+            color: #bc6cff;
+            font-size: 12px;
+            text-shadow: 0 0 3px #00f0ff;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>NEONPUMP</h1>
+        <nav>
+            <a href="index.html">Domov</a>
+            <a href="zoznam-cvikov.html">Zoznam cvikov</a>
+            <a href="o-nas.html">O nás</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <aside>
+            <h3>Kategórie</h3>
+            <ul>
+                <li><a href="zoznam-cvikov.html">Všetky</a></li>
+                <li><a href="komplexne-cviky.html">Komplexné cviky</a></li>
+                <li><a href="izolacne-cviky.html">Izolacne cviky</a></li>
+                <li><a href="chrbat.html">Chrbát</a></li>
+                <li><a href="nohy.html">Nohy</a></li>
+                <li><a href="ramena.html">Ramená</a></li>
+                <li><a href="biceps.html">Biceps</a></li>
+                <li><a href="triceps.html">Triceps</a></li>
+                <li><a href="brucho.html">Brucho</a></li>
+                <li><a href="hrudnik.html">Hrudnik</a></li>
+            </ul>
+        </aside>
+
+        <main>
+            <h2>Mŕtvy ťah (Deadlift)</h2>
+            <p>Jeden z najúčinnejších komplexných silových cvikov, ktorý rozvíja celkovú silu tela so silným dôrazom na zadný svalový reťazec.</p>
+
+            <div class="info-box">
+                <h4>Hlavné zapájané svaly</h4>
+                <p style="color: #cccccc; margin-bottom: 0;">Vzpriamovače chrbtice (erector spinae), veľký sedací sval (gluteus maximus), zadná strana stehien, trapézy a predlaktie.</p>
+            </div>
+
+            <h3>Správna technika</h3>
+            <ol>
+                <li><strong>Postoj pod činkou:</strong> Postav sa na šírku bokov tak, aby os činky prechádzala nad stredom chodidiel a takmer sa dotýkala holení.</li>
+                <li><strong>Úchop a nastavenie:</strong> Skloň sa, chyť os na šírku ramien (alebo tesne mimo nich), vytiahni hrudník dopredu a vyrovnaj chrbát do neutrálnej polohy.</li>
+                <li><strong>Zdvíhanie:</strong> Zatlač nohami do zeme a veď činku čo najbližšie pri tele, kým sa úplne nevystrieš do vzpriameného postoja.</li>
+                <li><strong>Spúšťanie:</strong> Kontrolovane odlož činku späť na zem tým, že najprv posunieš panvu vzad a až potom pokrčíš kolená.</li>
+            </ol>
+
+            <div class="info-box" style="margin-top: 20px; border-color: #ffb86b;">
+                <h4 style="color: #ffb86b; text-shadow: 0 0 5px #ffb86b;">Tip na vybavenie (Trhačky a opasok)</h4>
+                <p style="color: #cccccc; margin-bottom: 0;">Pri ťažších sériách ti môže začať povoľovať úchop – vtedy sú výborné trhačky, a pri maximálnych váhach pomôže aj pevný opasok. Základné série však rob bez pomôcok, aby si posilnil aj úchop a stred tela.</p>
+            </div>
+
+            <a href="index.html" class="back-btn">&larr; Späť na domovskú stránku</a>
+        </main>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 NEONPUMP – Všetky práva vyhradené.</p>
+    </footer>
+
+</body>
+</html>
