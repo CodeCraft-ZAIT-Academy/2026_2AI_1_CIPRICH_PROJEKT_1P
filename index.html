@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEONPUMP - Domov</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #f4f4f4;
+            color: #333333
+        }
+
+        header {
+            background-color: #ffffff;
+            padding: 20px;
+            border: 1px solid #cccccc;
+            text-align: center;
+            margin-bottom: 20px;
+            border-radius: 5px;
+        }
+
+        header h1 {
+            margin: 0 0 10px 0;
+            color: #007bff;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #007bff;
+            font-weight: bold;
+            margin: 0 10px;
+        }
+
+        .container {
+            display: flex;
+            gap: 20px;
+        }
+
+        aside {
+            width: 220px;
+            background-color: #ffffff;
+            padding: 15px;
+            border: 1px solid #cccccc;
+            border-radius: 5px;
+        }
+
+        aside h3 {
+            margin-top: 0;
+
+
+        }
+
+        aside ul {
+            list-style-type: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        aside li {
+            margin-bottom: 8px;
+        }
+
+        aside a {
+            text-decoration: none;
+            color: #333;
+            display: block;
+            padding: 5px;
+            background-color: #f4f4f4;
+            border-radius: 3px;
+        }
+
+        aside a {
+            text-decoration: none;
+            color: #333;
+            display: block;
+            padding: 5px;
+            background-color: #f4f4f4;
+            border-radius: 3px;
+        }
+
+        aside a:hover {
+            background-color: #e0e0e0;
+        }
+
+        main {
+            flex: 1;
+            background-color: #ffffff;
+            padding: 15px;
+            border: 1px solid #cccccc;
+            border-radius: 5px;
+        }
+
+        .grid {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background-color: #f9f9f9;
+            padding: 15px;
+            border: 1px solid #cccccc;
+            border-radius: 5px;
+            width: calc(50% - 10px) ;
+            box-sizing: border-box;
+        }
+
+        .card h4 {
+            margin-top: 0;
+            color: #333;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>NEONPUMP</h1>
+        <nav>
+            <a href="index.html">Domov</a>
+            <a href="cviky.html">Cviky</a>
+            <a href="o-nas.html">O nas</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <aside>
+            <h3>Kategorie</h3>
+            <ul>
+                <li><a href="#">Vsetky</a></li>
+                <li><a href="#">Hrudnik</a></li>
+                <li><a href="#">Chrbat</a></li>
+                <li><a href="#">Nohy</a></li>
+            </ul>
+        </aside>
+
+        <main>
+            <h2>Vitajte v NEONPUMP</h2>
+            <p>Tento portal sluzi ako jednoduchy sprievodca spravnou technikou cvicenia pre zaciatocnikov aj pokrocilych. Vyber si cvik z ponuky a zistite, ktore svalove partie zapajate.</p>
+
+            <h3>Oblubene cviky</h3>
+            <div class="grid"></div>
+            <div class="card">
+                <h4>Lat Pulldown</h4>
+                <p>Lat Pulldown je cvik zamerany na posilnenie svalov chrbta, hlavne latissimus dorsi.</p>
+            </div>
+            <div class="card">
+                <h4>Bench Press</h4>
+                <p>Bench Press je cvik zamerany na posilnenie hrudnika a tricepsov.</p>
+            </div>
+        </main>
+    </div>
+</body>
+
+</html>
