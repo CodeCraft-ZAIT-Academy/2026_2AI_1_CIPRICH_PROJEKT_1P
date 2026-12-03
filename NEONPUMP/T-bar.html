@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>NEONPUMP - T-Bar Row</title>
+    <title>NEONPUMP - T-Bar row</title>
     <style>
         * {
             box-sizing: border-box;
@@ -50,20 +50,24 @@
         .container {
             display: flex;
             gap: 20px;
+            align-items: flex-start;
         }
 
         aside {
-            width: 220px;
+            width: 215px;
             background-color: #12183b;
-            padding: 15px;
+            padding: 12px;
             border: 1px solid #bc6cff;
             box-shadow: 0 0 10px #bc6cff;
             border-radius: 8px;
             flex-shrink: 0;
+            align-self: flex-start;
         }
 
         aside h3 {
             margin-top: 0;
+            margin-bottom: 10px;
+            font-size: 16px;
             color: #bc6cff;
             text-shadow: 0 0 5px #bc6cff;
         }
@@ -75,14 +79,19 @@
         }
 
         aside li {
-            margin-bottom: 10px;
+            margin-bottom: 7px;
+        }
+
+        aside li:last-child {
+            margin-bottom: 0;
         }
 
         aside a {
             text-decoration: none;
             color: #ffffff;
             display: block;
-            padding: 8px;
+            padding: 6px 8px;
+            font-size: 14px;
             background-color: #192052;
             border-radius: 4px;
             border: 1px solid #bc6cff;
@@ -93,6 +102,31 @@
             background-color: #ffb86b;
             color: #0b0f2b;
             box-shadow: 0 0 10px #ffb86b;
+        }
+
+        .mini-sq {
+            display: inline-block;
+            width: 11px;
+            height: 11px;
+            border-radius: 2px;
+            margin-right: 7px;
+            vertical-align: middle;
+        }
+
+        .sq-pink {
+            background-color: #ff5ca8;
+        }
+
+        .sq-cyan {
+            background-color: #00f0ff;
+        }
+
+        .sq-purple {
+            background-color: #bc6cff;
+        }
+
+        .sq-orange {
+            background-color: #ffb86b;
         }
 
         main {
@@ -111,27 +145,83 @@
             font-size: 28px;
         }
 
+        .two-boxes {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+
         .info-box {
+            flex: 1;
             background-color: #192052;
             border: 1px solid #00f0ff;
             padding: 15px;
             border-radius: 6px;
-            margin-bottom: 20px;
+        }
+
+        .info-box-purple {
+            border-color: #bc6cff;
         }
 
         .info-box h4 {
             color: #ff5ca8;
             margin-top: 0;
+            margin-bottom: 8px;
             text-shadow: 0 0 5px #ff5ca8;
         }
 
+        .info-box-purple h4 {
+            color: #bc6cff;
+            text-shadow: 0 0 5px #bc6cff;
+        }
+
+        .steps-title {
+            color: #ffb86b;
+            text-shadow: 0 0 5px #ffb86b;
+            margin-bottom: 12px;
+        }
+
         ol {
+            list-style-type: none;
+            padding: 0;
+            margin: 0;
             color: #cccccc;
             line-height: 1.6;
         }
 
         ol li {
+            background-color: #192052;
+            border-left: 4px solid #00f0ff;
+            padding: 10px 14px;
+            border-radius: 4px;
+            margin-bottom: 10px;
+        }
+
+        ol li:nth-child(2) {
+            border-left-color: #ff5ca8;
+        }
+
+        ol li:nth-child(3) {
+            border-left-color: #bc6cff;
+        }
+
+        ol li:nth-child(4) {
+            border-left-color: #ffb86b;
+        }
+
+        .tip-box {
+            background-color: #192052;
+            border: 1px solid #ffb86b;
+            padding: 15px;
+            border-radius: 6px;
+            margin-top: 20px;
+        }
+
+        .tip-box h4 {
+            color: #ffb86b;
+            margin-top: 0;
             margin-bottom: 8px;
+            text-shadow: 0 0 5px #ffb86b;
         }
 
         .back-btn {
@@ -160,6 +250,17 @@
             font-size: 12px;
             text-shadow: 0 0 3px #00f0ff;
         }
+
+        @media (max-width: 768px) {
+            .container,
+            .two-boxes {
+                flex-direction: column;
+            }
+
+            aside {
+                width: 100%;
+            }
+        }
     </style>
 </head>
 <body>
@@ -169,55 +270,62 @@
         <nav>
             <a href="index.html">Domov</a>
             <a href="zoznam-cvikov.html">Zoznam cvikov</a>
-            <a href="o-nas.html">O nás</a>
+            <a href="o-nas.html">O nas</a>
         </nav>
     </header>
 
     <div class="container">
         <aside>
-            <h3>Kategórie</h3>
+            <h3><span class="mini-sq sq-purple"></span>Kategorie</h3>
             <ul>
-                <li><a href="zoznam-cvikov.html">Všetky</a></li>
-                <li><a href="komplexne-cviky.html">Komplexné cviky</a></li>
-                <li><a href="izolacne-cviky.html">Izolacne cviky</a></li>
-                <li><a href="chrbat.html">Chrbát</a></li>
-                <li><a href="nohy.html">Nohy</a></li>
-                <li><a href="ramena.html">Ramená</a></li>
-                <li><a href="biceps.html">Biceps</a></li>
-                <li><a href="triceps.html">Triceps</a></li>
-                <li><a href="brucho.html">Brucho</a></li>
-                <li><a href="hrudnik.html">Hrudnik</a></li>
+                <li><a href="zoznam-cvikov.html"><span class="mini-sq sq-cyan"></span>Vsetky</a></li>
+                <li><a href="zoznam-cvikov.html#komplexne"><span class="mini-sq sq-orange"></span>Komplexne cviky</a></li>
+                <li><a href="zoznam-cvikov.html#izolacne"><span class="mini-sq sq-pink"></span>Izolacne cviky</a></li>
+                <li><a href="zoznam-cvikov.html#chrbat"><span class="mini-sq sq-cyan"></span>Chrbat</a></li>
+                <li><a href="zoznam-cvikov.html#nohy"><span class="mini-sq sq-orange"></span>Nohy</a></li>
+                <li><a href="zoznam-cvikov.html#ramena"><span class="mini-sq sq-purple"></span>Ramena</a></li>
+                <li><a href="zoznam-cvikov.html#biceps"><span class="mini-sq sq-pink"></span>Biceps</a></li>
+                <li><a href="zoznam-cvikov.html#triceps"><span class="mini-sq sq-cyan"></span>Triceps</a></li>
+                <li><a href="zoznam-cvikov.html#brucho"><span class="mini-sq sq-orange"></span>Brucho</a></li>
+                <li><a href="zoznam-cvikov.html#hrudnik"><span class="mini-sq sq-pink"></span>Hrudnik</a></li>
             </ul>
         </aside>
 
         <main>
-            <h2>T-Bar Row (Príťahy T-osy)</h2>
-            <p>Výborný silový a objemový cvik na chrbát, ktorý umožňuje bezpečne naložiť ťažšie váhy a cieli najmä na stred chrbta a jeho hrúbku.</p>
+            <h2><span class="mini-sq sq-cyan"></span>T-Bar row</h2>
+            <p>Silovy tahovy cvik zamerany na hrubku a silu stredu chrbta, najSirsi sval chrbatu a zadne ramena.</p>
 
-            <div class="info-box">
-                <h4>Hlavné zapájané svaly</h4>
-                <p style="color: #cccccc; margin-bottom: 0;">Najširší sval chrbta (latissimus dorsi), stredná časť trapézov, rombické svaly, zadné delty a biceps.</p>
+            <div class="two-boxes">
+                <div class="info-box">
+                    <h4><span class="mini-sq sq-pink"></span>Hlavne zapajane svaly</h4>
+                    <p style="color: #cccccc; margin-bottom: 0;">Stred chrbta, najSirsi sval chrbatu, trapozy, zadne delty a biceps.</p>
+                </div>
+
+                <div class="info-box info-box-purple">
+                    <h4><span class="mini-sq sq-purple"></span>Typ cviku</h4>
+                    <p style="color: #cccccc; margin-bottom: 0;">Tahovy cvik v predklone • Chrbat • Hrubka a sila.</p>
+                </div>
             </div>
 
-            <h3>Správna technika</h3>
+            <h3 class="steps-title"><span class="mini-sq sq-orange"></span>Spravna technika</h3>
             <ol>
-                <li><strong>Postoj a úchop:</strong> Postav sa obkročmo nad os (alebo sa zapri o opierku na stroji), mierne pokrč kolená a chyť rukoväť pevne oboma rukami.</li>
-                <li><strong>Nastavenie trupu:</strong> Predkloň sa s rovným, spevneným chrbtom, zapoj stred tela a drž hlavu v predĺžení chrbtice.</li>
-                <li><strong>Príťah:</strong> Ťahaj závažie smerom k bruchu alebo spodnej časti hrudníka vedením lakťov dozadu a na konci pohybu stiahni lopatky k sebe.</li>
-                <li><strong>Kontrolované spúšťanie:</strong> Pomaly spúšťaj závažie nadol až do natiahnutia chrbta bez toho, aby si sa zhrbil alebo trhal trupom.</li>
+                <li><strong>1. Postoj a opora:</strong> Postav sa obkrocmo nad tyc s mierne pokrcenymi kolenami a predklon trup s rovnym chrbtom.</li>
+                <li><strong>2. Uchop madla:</strong> Chyt madlo alebo tyc pevne a udrzuj stabilny stred tela bez gulatienia krizov.</li>
+                <li><strong>3. Pritah k hrudniku:</strong> Tahaj zavazie smerom k trupu tak, aby lakte isli dozadu a lopatky sa stiahli k sebe.</li>
+                <li><strong>4. Kontrolovany navrat:</strong> Pomaly spusti zavazie spat dole do natiahnutia pazi bez straty napätia v chrbte.</li>
             </ol>
 
-            <div class="info-box" style="margin-top: 20px; border-color: #ffb86b;">
-                <h4 style="color: #ffb86b; text-shadow: 0 0 5px #ffb86b;">Tip na vybavenie (Trhačky a opasok)</h4>
-                <p style="color: #cccccc; margin-bottom: 0;">Pri ťažkých sériách na T-bar row ti môžu pomôcť trhačky, ak ti skôr unaví úchop než chrbát, a pri voľnej tyči bez opierky hrudníka môže byť užitočný aj opasok na stabilizáciu trupu.</p>
+            <div class="tip-box">
+                <h4><span class="mini-sq sq-orange"></span>Tip na bezpecnost</h4>
+                <p style="color: #cccccc; margin-bottom: 0;">Nepomahaj si prudkym trhnutim trupu a nezaokruhluj chrbticu. Ak sa ti vaha tazko kontroluje, zniz zataz a zameraj sa na ciste stiahnutie lopatiek.</p>
             </div>
 
-            <a href="index.html" class="back-btn">&larr; Späť na domovskú stránku</a>
+            <a href="zoznam-cvikov.html" class="back-btn">Spat na zoznam cvikov</a>
         </main>
     </div>
 
     <footer>
-        <p>&copy; 2026 NEONPUMP – Všetky práva vyhradené.</p>
+        <p>&copy; 2026 NEONPUMP - Vsetky prava vyhradene.</p>
     </footer>
 
 </body>

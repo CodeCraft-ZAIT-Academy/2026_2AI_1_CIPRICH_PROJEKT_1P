@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEONPUMP - Predkopavanie na stroji</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #0b0f2b;
+            color: #ffffff;
+        }
+
+        header {
+            background-color: #12183b;
+            padding: 20px;
+            border: 2px solid #ff5ca8;
+            box-shadow: 0 0 15px #ff5ca8;
+            text-align: center;
+            margin-bottom: 20px;
+            border-radius: 5px;
+        }
+
+        header h1 {
+            margin: 0 0 10px 0;
+            color: #ffffff;
+            font-size: 36px;
+            text-shadow: 0 0 10px #ff5ca8, 0 0 20px #ff5ca8;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #00f0ff;
+            font-weight: bold;
+            margin: 0 10px;
+            text-shadow: 0 0 5px #00f0ff;
+        }
+
+        nav a:hover {
+            color: #ffb86b;
+            text-shadow: 0 0 5px #ffb86b;
+        }
+
+        .container {
+            display: flex;
+            gap: 20px;
+            align-items: flex-start;
+        }
+
+        aside {
+            width: 215px;
+            background-color: #12183b;
+            padding: 12px;
+            border: 1px solid #bc6cff;
+            box-shadow: 0 0 10px #bc6cff;
+            border-radius: 8px;
+            flex-shrink: 0;
+            align-self: flex-start;
+        }
+
+        aside h3 {
+            margin-top: 0;
+            margin-bottom: 10px;
+            font-size: 16px;
+            color: #bc6cff;
+            text-shadow: 0 0 5px #bc6cff;
+        }
+
+        aside ul {
+            list-style-type: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        aside li {
+            margin-bottom: 7px;
+        }
+
+        aside li:last-child {
+            margin-bottom: 0;
+        }
+
+        aside a {
+            text-decoration: none;
+            color: #ffffff;
+            display: block;
+            padding: 6px 8px;
+            font-size: 14px;
+            background-color: #192052;
+            border-radius: 4px;
+            border: 1px solid #bc6cff;
+            transition: 0.2s;
+        }
+
+        aside a:hover {
+            background-color: #ffb86b;
+            color: #0b0f2b;
+            box-shadow: 0 0 10px #ffb86b;
+        }
+
+        .mini-sq {
+            display: inline-block;
+            width: 11px;
+            height: 11px;
+            border-radius: 2px;
+            margin-right: 7px;
+            vertical-align: middle;
+        }
+
+        .sq-pink {
+            background-color: #ff5ca8;
+        }
+
+        .sq-cyan {
+            background-color: #00f0ff;
+        }
+
+        .sq-purple {
+            background-color: #bc6cff;
+        }
+
+        .sq-orange {
+            background-color: #ffb86b;
+        }
+
+        main {
+            flex: 1;
+            background-color: #12183b;
+            padding: 25px;
+            border: 2px solid #00f0ff;
+            box-shadow: 0 0 15px #00f0ff;
+            border-radius: 8px;
+        }
+
+        main h2 {
+            color: #00f0ff;
+            text-shadow: 0 0 8px #00f0ff;
+            margin-top: 0;
+            font-size: 28px;
+        }
+
+        .two-boxes {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+
+        .info-box {
+            flex: 1;
+            background-color: #192052;
+            border: 1px solid #00f0ff;
+            padding: 15px;
+            border-radius: 6px;
+        }
+
+        .info-box-purple {
+            border-color: #bc6cff;
+        }
+
+        .info-box h4 {
+            color: #ff5ca8;
+            margin-top: 0;
+            margin-bottom: 8px;
+            text-shadow: 0 0 5px #ff5ca8;
+        }
+
+        .info-box-purple h4 {
+            color: #bc6cff;
+            text-shadow: 0 0 5px #bc6cff;
+        }
+
+        .steps-title {
+            color: #ffb86b;
+            text-shadow: 0 0 5px #ffb86b;
+            margin-bottom: 12px;
+        }
+
+        ol {
+            list-style-type: none;
+            padding: 0;
+            margin: 0;
+            color: #cccccc;
+            line-height: 1.6;
+        }
+
+        ol li {
+            background-color: #192052;
+            border-left: 4px solid #00f0ff;
+            padding: 10px 14px;
+            border-radius: 4px;
+            margin-bottom: 10px;
+        }
+
+        ol li:nth-child(2) {
+            border-left-color: #ff5ca8;
+        }
+
+        ol li:nth-child(3) {
+            border-left-color: #bc6cff;
+        }
+
+        ol li:nth-child(4) {
+            border-left-color: #ffb86b;
+        }
+
+        .tip-box {
+            background-color: #192052;
+            border: 1px solid #ffb86b;
+            padding: 15px;
+            border-radius: 6px;
+            margin-top: 20px;
+        }
+
+        .tip-box h4 {
+            color: #ffb86b;
+            margin-top: 0;
+            margin-bottom: 8px;
+            text-shadow: 0 0 5px #ffb86b;
+        }
+
+        .back-btn {
+            display: inline-block;
+            margin-top: 20px;
+            text-decoration: none;
+            background-color: #192052;
+            color: #00f0ff;
+            border: 1px solid #00f0ff;
+            padding: 10px 15px;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: 0.2s;
+        }
+
+        .back-btn:hover {
+            background-color: #00f0ff;
+            color: #0b0f2b;
+            box-shadow: 0 0 10px #00f0ff;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 20px;
+            color: #bc6cff;
+            font-size: 12px;
+            text-shadow: 0 0 3px #00f0ff;
+        }
+
+        @media (max-width: 768px) {
+            .container,
+            .two-boxes {
+                flex-direction: column;
+            }
+
+            aside {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>NEONPUMP</h1>
+        <nav>
+            <a href="index.html">Domov</a>
+            <a href="zoznam-cvikov.html">Zoznam cvikov</a>
+            <a href="o-nas.html">O nas</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <aside>
+            <h3><span class="mini-sq sq-purple"></span>Kategorie</h3>
+            <ul>
+                <li><a href="zoznam-cvikov.html"><span class="mini-sq sq-cyan"></span>Vsetky</a></li>
+                <li><a href="zoznam-cvikov.html#komplexne"><span class="mini-sq sq-orange"></span>Komplexne cviky</a></li>
+                <li><a href="zoznam-cvikov.html#izolacne"><span class="mini-sq sq-pink"></span>Izolacne cviky</a></li>
+                <li><a href="zoznam-cvikov.html#chrbat"><span class="mini-sq sq-cyan"></span>Chrbat</a></li>
+                <li><a href="zoznam-cvikov.html#nohy"><span class="mini-sq sq-orange"></span>Nohy</a></li>
+                <li><a href="zoznam-cvikov.html#ramena"><span class="mini-sq sq-purple"></span>Ramena</a></li>
+                <li><a href="zoznam-cvikov.html#biceps"><span class="mini-sq sq-pink"></span>Biceps</a></li>
+                <li><a href="zoznam-cvikov.html#triceps"><span class="mini-sq sq-cyan"></span>Triceps</a></li>
+                <li><a href="zoznam-cvikov.html#brucho"><span class="mini-sq sq-orange"></span>Brucho</a></li>
+                <li><a href="zoznam-cvikov.html#hrudnik"><span class="mini-sq sq-pink"></span>Hrudnik</a></li>
+            </ul>
+        </aside>
+
+        <main>
+            <h2><span class="mini-sq sq-cyan"></span>Predkopavanie na stroji</h2>
+            <p>Izolovany cvik zamerany na prednu stranu stehien (kvadricepsy) bez zatazenia chrbtice.</p>
+
+            <div class="two-boxes">
+                <div class="info-box">
+                    <h4><span class="mini-sq sq-pink"></span>Hlavne zapajane svaly</h4>
+                    <p style="color: #cccccc; margin-bottom: 0;">Stvorhlavy sval stehna (quadriceps femoris) a predna cast stehien.</p>
+                </div>
+
+                <div class="info-box info-box-purple">
+                    <h4><span class="mini-sq sq-purple"></span>Typ cviku</h4>
+                    <p style="color: #cccccc; margin-bottom: 0;">Izolacny strojovy cvik • Nohy • Vysoka kontrola pohybu.</p>
+                </div>
+            </div>
+
+            <h3 class="steps-title"><span class="mini-sq sq-orange"></span>Spravna technika</h3>
+            <ol>
+                <li><strong>1. Nastavenie stroja:</strong> Sadni si tak, aby kolena boli v jednej rovine s osou stroja a valec priliehal nad clenkami.</li>
+                <li><strong>2. Opora trupu:</strong> Opri chrbat o opierku, pevne sa chyt madiel a zapoj stred tela.</li>
+                <li><strong>3. Vystretie noh:</strong> Plynule vystri nohy smerom nahor a na sekundu zatni predne stehna.</li>
+                <li><strong>4. Kontrolovany navrat:</strong> Pomaly spusti nohy spat dole bez narazu zavazia.</li>
+            </ol>
+
+            <div class="tip-box">
+                <h4><span class="mini-sq sq-orange"></span>Tip na bezpecnost</h4>
+                <p style="color: #cccccc; margin-bottom: 0;">V hornej polohe kolena prudko nevystreluj do tvrdeho zamknutia. Pouzivaj primeranu vahu, aby si pohyb vedel stale cisto kontrolovat.</p>
+            </div>
+
+            <a href="zoznam-cvikov.html" class="back-btn">Spat na zoznam cvikov</a>
+        </main>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 NEONPUMP - Vsetky prava vyhradene.</p>
+    </footer>
+
+</body>
+</html>
